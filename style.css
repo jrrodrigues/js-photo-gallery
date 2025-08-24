@@ -1,0 +1,75 @@
+body {
+    /* Define a fonte e remove as margens padrão do corpo da página */
+    font-family: sans-serif;
+    margin: 0;
+    
+    /* Centraliza o conteúdo principal na vertical e horizontal */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* Cor de fundo suave para a página */
+    background-color: #f0f0f0;
+}
+
+main {
+    /* Alinha o conteúdo centralmente */
+    text-align: center;
+}
+
+#image {
+    /* Define as dimensões da área de visualização */
+    width: 600px;
+    height: 400px;
+    
+    /* Configura o background para cobrir a área sem distorcer a imagem */
+    background-size: cover;
+    background-position: center;
+    background-color: #e0e0e0;
+    
+    /* Adiciona uma borda e centraliza o texto */
+    border: 2px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    
+    /* Adiciona uma transição suave para a imagem de fundo */
+    transition: background-image 0.5s ease-in-out;
+}
+
+.thumbnail-container {
+    /* Organiza as miniaturas em uma linha com espaçamento */
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.previewPic {
+    /* Define as dimensões das miniaturas */
+    width: 150px;
+    height: 100px;
+    
+    /* Garante que a imagem preencha a área sem distorcer */
+    object-fit: cover;
+    
+    /* Adiciona uma borda e um ponteiro de mouse */
+    border: 2px solid #ccc;
+    cursor: pointer;
+    
+    /* Adiciona uma transição suave para a borda */
+    transition: border-color 0.3s ease;
+    
+    /* Garante que a imagem possa ser focada por teclado */
+    outline: none;
+}
+
+/* Estilo para a miniatura quando o mouse passa sobre ela ou quando ela está em foco */
+.previewPic:hover,
+.previewPic:focus {
+    /* Altera a cor da borda para indicar interatividade */
+    border-color: #007BFF;
+}

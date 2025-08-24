@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabindex()">
+
+    <main>
+        <div id="image">
+            Passe o mouse ou navegue com o teclado para ver a imagem aqui.
+        </div>
+
+        <div class="thumbnail-container">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1025/150/100" alt="Filhotes de pug se abraçando em um gramado.">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1080/150/100" alt="Um grupo de cães em uma caminhada.">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1084/150/100" alt="Uma estrada sinuosa na floresta sob a luz do sol.">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1082/150/100" alt="Uma cabana aconchegante na neve.">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1081/150/100" alt="Montanhas cobertas de nuvens ao nascer do sol.">
+            <img class="previewPic" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" src="https://picsum.photos/id/1069/150/100" alt="Uma ponte de pedestres iluminada sobre a água à noite.">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
